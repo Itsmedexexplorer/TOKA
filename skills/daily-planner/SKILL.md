@@ -6,7 +6,7 @@ category: Productivity
 
 # Daily planner
 
-1. Collect today's tasks (typed, pasted, or from TO'KA's notes) and fixed commitments with times. Ask what time they start and finish if it isn't clear.
+1. Collect today's tasks (typed, pasted, or from Pipo's notes) and fixed commitments with times. Ask what time they start and finish if it isn't clear.
 2. Estimate each task honestly and mark the top three that matter most.
 3. Plan the day:
    - Hardest or most important work in the first focused block.
