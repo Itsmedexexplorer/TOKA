@@ -14,11 +14,13 @@
   &nbsp;·&nbsp;
   <a href="#linux"><b>⬇ Install on Linux</b></a>
   &nbsp;·&nbsp;
+  <a href="https://pipocat.vercel.app"><b>Website</b></a>
+  &nbsp;·&nbsp;
   <a href="GUIDE.md">User guide</a>
 </p>
 
 <p align="center">
-  <img src="images/hero.jpg" width="860" alt="Pipo, a small fluffy black cat with big white eyes, sitting on a keyboard key at sunset" />
+  <a href="https://pipocat.vercel.app"><img src="images/hero.jpg" width="860" alt="Pipo, a small fluffy black cat with big white eyes, sitting on a keyboard key at sunset" /></a>
 </p>
 
 ---
